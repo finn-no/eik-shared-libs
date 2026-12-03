@@ -1,5 +1,5 @@
 {
-  "name": "maplibre-gl",
+  "name": "@finn-no/maplibre-gl",
   "version": "0.0.0",
   "description": "Maplibre-gl for NMP",
   "type": "module",
