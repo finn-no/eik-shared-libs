@@ -29,7 +29,7 @@
     "packages/workbox-window"
   ],
   "devDependencies": {
-    "@eik/cli": "3.2.9",
+    "@eik/cli": "3.2.13",
     "@eik/esbuild-plugin": "2.0.22",
     "browserslist": "4.30.0",
     "browserslist-to-esbuild": "2.1.1",
